@@ -1,0 +1,67 @@
+/*     Admin Input    */
+.admin_form, .form-check {
+    margin-bottom: 0;
+    padding: 10px 10px;
+}
+  
+.admin_form label, .form-check label {
+    margin-bottom: .5rem !important;
+    color: #3f4047 !important;
+    font-weight: 400;
+    font-size: 1rem !important;
+}
+.admin_form .form-control {
+    width: 100% !important;
+    padding: 8px 8px;
+}
+.submit-btn{
+    padding: 8px 8px;
+    width: 100% !important;
+ 
+    margin-bottom: 10px !important;
+}
+
+/*     Card     */
+.card {
+    border-radius: 0px;
+    background-color: #ffffff;
+    margin-bottom: 30px;
+    -webkit-box-shadow: 0px 1px 15px 1px rgba(69, 65, 78, 0.08);
+    -moz-box-shadow: 0px 1px 15px 1px rgba(69, 65, 78, 0.08);
+    box-shadow: 0px 1px 15px 1px rgba(69, 65, 78, 0.08);
+    border: 1px solid #eee;
+  }
+  .card .card-header {
+    padding: 15px 15px;
+    background-color: transparent;
+    border-bottom: 1px solid #ebedf2 !important;
+  }
+  .card .card-title {
+    margin: 0;
+    color: #575962;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+  
+.admin_bg img{
+    width: 100% !important;
+    height:450px !important;
+    background-size: cover !important;
+}
+.admin_sec{
+    padding-top: 55px !important;
+}
+.company_set{
+    padding-top: 35px !important;
+}
+.admin_form .forgetpass {
+    float: right;
+    color: #ff646d !important
+}
+.login-sec{
+    margin-top:27px !important;
+}
+.main_sec{
+    padding-top: 85px !important;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login | Inventory App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="assets/bootstrap.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,600,700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="row admin_sec justify-content-center align-items-center min-vh-100">
+                <div class="col-md-6">
+                    <div class="card shadow-lg">
+                        <div class="card-body px-4 py-4">
+                            <h3 class="text-center mb-4">Admin Login</h3>
+                            
+                            <!-- Email or Username -->
+                            <div class="form-group">
+                                <label for="adminUsername">Email / Username</label>
+                                <input type="text" class="form-control" id="adminUsername" placeholder="Enter your email or username">
+                            </div>
+
+                            <!-- Password -->
+                            <div class="form-group">
+                                <label for="adminPassword">Password</label>
+                                <input type="password" class="form-control" id="adminPassword" placeholder="Enter your password">
+                            </div>
+
+                            <!-- Submit -->
+							 <a href="admin_Dashboard.html" class="btn btn-primary btn-block">Login</a>
+							 <!--
+                            <button class="btn btn-primary btn-block" href="admin_Dashboard.html">Login</button>
+							-->
+                            <!-- Link -->
+                            <p class="text-center mt-3">
+                                Not registered? <a href="signup.html">Create Account</a>
+                            </p>
+
+                            <!-- Note -->
+                            <p class="text-muted text-center small">Only admins are allowed on this page</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Files -->
+    <script src="assets/js/core/jquery.3.2.1.min.js"></script>
+    <script src="assets/js/core/popper.min.js"></script>
+    <script src="assets/js/core/bootstrap.min.js"></script>
+</body>
+</html>
